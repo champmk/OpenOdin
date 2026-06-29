@@ -1,0 +1,11 @@
+# OpenOdin v0.1 — always-on local wake-word listener
+pvporcupine>=3.0.0      # default wake engine — instant "hey odin" via Picovoice console
+openwakeword>=0.6.0     # open alternative — train your own "hey odin"
+onnxruntime>=1.17       # inference backend for openWakeWord
+sounddevice>=0.4.6      # low-latency mic capture (PortAudio, bundled wheel on Windows)
+numpy>=1.24
+faster-whisper>=1.0     # local speech-to-text (v0.2)
+ollama>=0.4             # local LLM client — intent router (v0.2)
+pystray>=0.19           # system-tray app
+pillow>=10.0            # tray icon image
+python-dotenv>=1.0      # load .env (Picovoice access key)

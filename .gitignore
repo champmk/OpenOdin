@@ -1,0 +1,17 @@
+# secrets & local config
+.env
+
+# wake-word artifacts (account-bound / your own models — keep them local)
+*.ppn
+assets/*.onnx
+assets/*.tflite
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# audio scratch
+*.wav
